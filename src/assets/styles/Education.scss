@@ -1,0 +1,142 @@
+.education-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+
+    h1, h3, h4, p, span {
+        font-family: "Roboto", sans-serif;
+    }
+}
+
+.education-card {
+    display: flex;
+    align-items: start;
+    padding: 1.5em;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 10px;
+    transition: all 0.3s ease;
+
+    &:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        background: rgba(255, 255, 255, 0.05);
+    }
+}
+
+.school-logo {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-right: 1.5em;
+    border-radius: 50%;
+    background: white;
+    padding: 5px;
+    flex-shrink: 0;
+}
+
+.education-content {
+    flex: 1;
+
+    h3 {
+        color: white;
+        margin: 0 0 0.1em 0;
+        font-size: 1.3rem;
+    }
+
+    h4 {
+        margin: 0 0 0.2em 0;
+        color: #c0c0c0;
+        font-weight: 700;
+        font-size: 1.05rem;
+
+        i {
+            color: #c0c0c0;
+        }
+    }
+}
+
+.education-details {
+    margin-top: 0.5em;
+    padding-left: 1em;
+    border-left: 3px solid #C7D1EB;
+
+    p {
+        margin: 0.3em 0;
+        text-transform: uppercase;
+        font-size: 0.85rem;
+        letter-spacing: 0.5px;
+    }
+}
+
+.grade {
+    display: inline-block;
+    background: none;
+    padding: 0;
+    border-radius: 0;
+    font-weight: bold;
+    font-size: 0.95rem;
+    margin-top: 0.3em;
+    color: #C7D1EB;
+    text-transform: none;
+    letter-spacing: 0;
+}
+
+.des {
+    color: #C7D1EB !important;
+    text-transform: none;
+    letter-spacing: 0;
+    font-size: 0.8rem;
+}
+
+.light-mode {
+    .education-card {
+        background: rgba(140, 160, 225, 0.12);
+
+        &:hover {
+            background: rgba(140, 160, 225, 0.2);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+    }
+
+    .education-content h3 {
+        color: #0d1116;
+    }
+
+    .education-content h4 {
+        color: #333;
+        font-weight: 700;
+
+        i {
+            color: #333;
+        }
+    }
+
+    .education-details p {
+        color: #333;
+    }
+
+    .grade {
+        background: none;
+        color: #C7D1EB;
+    }
+
+    .des {
+        color: #0d1116 !important;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .education-card {
+        padding: 1em;
+    }
+
+    .school-logo {
+        width: 60px;
+        height: 60px;
+        margin-right: 1em;
+    }
+
+    .education-content h3 {
+        font-size: 1.1rem;
+    }
+}
