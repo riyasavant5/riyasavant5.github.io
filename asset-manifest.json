@@ -1,0 +1,28 @@
+{
+  "files": {
+    "main.css": "/static/css/main.96025ffc.css",
+    "main.js": "/static/js/main.43cc4b89.js",
+    "static/js/453.b05d8aa5.chunk.js": "/static/js/453.b05d8aa5.chunk.js",
+    "static/media/Bishops.png": "/static/media/Bishops.ae51ba7d5befc0f05f22.png",
+    "static/media/Riyu5.jpg": "/static/media/Riyu5.0ec2e71618be4964dbe3.jpg",
+    "static/media/bg-dark.png": "/static/media/bg-dark.f420c6b8458af72de935.png",
+    "static/media/Riyu9.jpg": "/static/media/Riyu9.d7d9ffeea8b66f42f7c7.jpg",
+    "static/media/Riyu6.jpg": "/static/media/Riyu6.54e91440171370e72e73.jpg",
+    "static/media/Riyu7.jpg": "/static/media/Riyu7.034702aae7605599da90.jpg",
+    "static/media/Riyu8.jpg": "/static/media/Riyu8.65a5ee9ab69503881346.jpg",
+    "static/media/Riyu2.jpg": "/static/media/Riyu2.0ddfb9d52ad0955921d1.jpg",
+    "static/media/Riyu4.jpg": "/static/media/Riyu4.29194279c78a573858cc.jpg",
+    "static/media/Riyu.jpg": "/static/media/Riyu.c410dce188bc78efeeb5.jpg",
+    "static/media/Riyu3.jpg": "/static/media/Riyu3.e34d7d3476279ca4eebe.jpg",
+    "static/media/Riyu1.jpg": "/static/media/Riyu1.f5afb622e79736e28759.jpg",
+    "static/media/Columbia.png": "/static/media/Columbia.6f0177f5b7e111cdf9ad.png",
+    "index.html": "/index.html",
+    "main.96025ffc.css.map": "/static/css/main.96025ffc.css.map",
+    "main.43cc4b89.js.map": "/static/js/main.43cc4b89.js.map",
+    "453.b05d8aa5.chunk.js.map": "/static/js/453.b05d8aa5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.96025ffc.css",
+    "static/js/main.43cc4b89.js"
+  ]
+}
